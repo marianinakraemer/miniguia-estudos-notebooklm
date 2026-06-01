@@ -136,7 +136,3 @@ A combinação entre IA, curadoria de conteúdo e pensamento crítico possibilit
 
 ---
 
-## 🔗 Link do Projeto
-
-
----
