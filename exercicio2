@@ -1,0 +1,93 @@
+
+🧱 Passo 1 — Definição de Intenção
+Quero que a IA analise feedbacks de clientes sobre aplicativo bancário (app mobile) para identificar principais reclamações, elogios e oportunidades de melhoria na experiência digital.
+O resultado será usado por equipes de produto e experiência do cliente para apoiar melhorias no aplicativo e priorização de correções.
+A entrega deve conter um resumo executivo, uma tabela com temas recorrentes e recomendações práticas.
+O resultado será considerado bom se for claro, organizado e gerar insights acionáveis para tomada de decisão.
+
+🧱 Passo 2 — Contexto e Restrições
+Contexto: Estou trabalhando com feedbacks de clientes bancários relacionados ao uso do aplicativo mobile (login, transferências, Pix e usabilidade geral).
+Dados disponíveis: A base contém data do comentário, texto do feedback, nota de satisfação (1 a 5) e funcionalidade mencionada (ex: Pix, login, extrato).
+Critérios de análise: A IA deve classificar os feedbacks por tema, sentimento (positivo/negativo/neutro) e urgência.
+Cuidados e restrições:
+
+Use apenas os dados fornecidos
+Não invente números, causas ou conclusões
+Não exponha dados pessoais ou sensíveis
+Se houver informação insuficiente, indique a limitação
+Não ignore feedbacks negativos
+Use linguagem simples, direta e orientada à decisão, seguindo boas práticas de governança (SOX), gestão de serviços (ITIL) e controle (COBIT)
+
+
+🧱 Passo 3 — Prompt Final
+Atue como analista de dados e experiência do cliente em um banco, com foco em melhoria contínua e boas práticas de governança (ITIL, COBIT e SOX).
+Sua tarefa é analisar feedbacks de clientes sobre aplicativo bancário (app mobile) para identificar principais reclamações, elogios e oportunidades de melhoria na experiência digital.
+Contexto:
+A análise será usada por equipes de produto e experiência do cliente para priorizar melhorias e correções no aplicativo, com base em dados reais de clientes.
+Dados disponíveis:
+Serão fornecidos dados contendo:
+
+Data do comentário
+Texto do feedback
+Nota de satisfação (1 a 5)
+Funcionalidade citada (ex: Pix, login, extrato)
+
+Instruções de análise:
+
+
+Classifique os feedbacks por:
+
+Tema (ex: login, lentidão, erro técnico, usabilidade)
+Sentimento (positivo, negativo, neutro)
+Urgência
+
+
+
+Identifique:
+
+Principais problemas recorrentes
+Elogios relevantes
+Oportunidades de melhoria
+
+
+
+Aponte evidências:
+
+Use exemplos curtos dos comentários
+
+
+
+Sugira ações práticas:
+
+Recomendações para melhoria do app
+Classifique por impacto e urgência
+
+
+
+
+📊 Formato da resposta:
+
+
+Resumo executivo (até 5 linhas)
+
+
+Tabela com:
+
+Tema
+Sentimento
+Evidência
+Ação recomendada
+
+
+
+Top 3 prioridades de melhoria
+
+
+
+⚠️ Restrições:
+
+Use apenas os dados fornecidos
+Não invente informações
+Não exponha dados sensíveis
+Informe limitações se existirem
+Use linguagem clara, objetiva e executiva
